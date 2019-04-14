@@ -1,6 +1,16 @@
-# View
+# View Description
 * View engine: `handlebars`.
 * View file extension: `*.handlebars` (Ex: `index.handlebars`)
+## Pages
+* Directory: `/views/pages'
+* Discribe the structure of any page.
+* Just write the code in the body, no need of `<body>` element, no need of `<head>` element.
+* Example: `index.handlebars`
+* Code:
+`{{> navbar}}
+<h1>{{title}}</h1>
+<p>Welcome to {{title}}</p>
+<p>This is the web project!</p>`
 ## Layouts
 * Directory: `/views/layouts`
 * Default layout: `main.handlebars`
