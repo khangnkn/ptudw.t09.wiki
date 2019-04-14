@@ -7,10 +7,10 @@
 * Just write the code in the body, no need of `<body>` element, no need of `<head>` element.
 * Example: `index.handlebars`
 * Code:
-`{{> navbar}}
-<h1>{{title}}</h1>
-<p>Welcome to {{title}}</p>
-<p>This is the web project!</p>`
+`{{> navbar}}`
+`<h1>{{title}}</h1>`
+`<p>Welcome to {{title}}</p>`
+`<p>This is the web project!</p>`
 ## Layouts
 * Directory: `/views/layouts`
 * Default layout: `main.handlebars`
