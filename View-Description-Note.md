@@ -1,5 +1,5 @@
 # View
-* View engine: handlebars.
+* View engine: `handlebars`.
 * View file extension: *.handlebars (Ex: index.handlebars)
 ## Layouts
 * Directory: /views/layouts
