@@ -2,7 +2,7 @@
 * View engine: `handlebars`.
 * View file extension: `*.handlebars` (Ex: `index.handlebars`)
 ## Pages
-* Directory: `/views/pages'
+* Directory: `/views/pages`
 * Discribe the structure of any page.
 * Just write the code in the body, no need of `<body>` element, no need of `<head>` element.
 * Example: `index.handlebars`
